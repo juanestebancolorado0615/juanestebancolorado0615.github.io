@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RainBow Cream - Proyecto</title>
+
+    
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;700&family=Nunito:wght@300;400;700&display=swap" rel="stylesheet">
+
+    
+    <link rel="stylesheet" href="diseñorainbow.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="logo">
+            🌈 <span class="rainbow">Rainbow</span><span class="cream">cream</span>
+        </div>
+        <nav class="menu" id="menu">
+            <a href="#">Inicio</a>
+            <a href="#">Sabores</a>
+            <a href="#">Pedidos</a>
+            <a href="#">Coleccionables</a>
+        </nav>
+        <div class="menu-toggle" id="menu-toggle">&#9776;</div>
+    </header>
+
+    <section class="titulo">
+        <h1>
+            <img src="Rainbowcream.jpg-remove and clean. jpg.png" alt="logo-titulo" width="400px">
+        </h1>
+        <h2>Sabores de niños, placeres de adultos</h2>
+    </section>
+
+<div class="fondo_completo">
+    <div class="informacion">
+        <h1> Nuestra descripcion web</h1>
+        <p>En Rainbow Cream transformamos el helado en una experiencia unica, divertida y llena de color.<br>
+        Cada cucharada convina sabores intensos, texturas suaves y un toque de 5% de alcohol,<br>
+         creando el equilibrio perfecto entre lo dulce y lo divertido.</p>
+    </div>
+
+    <div class="galeria">
+        <div class="imagenes" id="carrusel">
+            <img src="imagen 1 .jpg" alt="Sabor Fresa">
+            <img src="DIPPIN DOTS.jpeg" alt="Sabor Vainilla">
+            <img src="Ice Cream.jpeg" alt="Sabor Chocolate">
+            <img src="Minimelts ice cream 🍨.jpeg" alt="Sabor Menta">
+            <img src="pink.jpeg" alt="Sabor Frutas">
+        </div>
+
+        <button class="boton-galeria prev" onclick="mover(-1)">⟨</button>
+        <button class="boton-galeria next" onclick="mover(1)">⟩</button>
+    </div>
+
+    <script>
+        const menuToggle = document.getElementById("menu-toggle");
+        const menu = document.getElementById("menu");
+        menuToggle.addEventListener("click", () => {
+            menu.classList.toggle("active");
+        });
+
+        const carrusel = document.getElementById("carrusel");
+        const imagenes = carrusel.querySelectorAll("img");
+        const total = imagenes.length;
+        let indice = 0;
+
+        carrusel.style.width = `${total * 10}%`;
+
+        function mover(direccion) {
+            indice = (indice + direccion + total) % total;
+            carrusel.style.transform = `translateX(${-indice * (500 / total)}%)`;
+        }
+
+        setInterval(() => mover(1), 4000);
+    </script>
+</div>
+
+    <section class="sabores-section">
+  <h2 class="titulo-sabores">Nuestros Sabores</h2>
+  <div class="sabor">
+    <div class="sabor-texto">
+      <h3>Fresa con vino rosado</h3>
+      <p>Este helado combina la dulzura jugosa de las fresas frescas con el toque elegante del vino rosado. Su textura cremosa envuelve el paladar con notas ligeras a frutos rojos, mientras el vino aporta un suave aroma floral y un final ligeramente espumoso. Es un sabor romántico, refrescante y sofisticado, perfecto para quienes disfrutan un toque dulce con matices de madurez</p>
+    </div>
+    <img src="pink.jpeg" alt="Helado de fresa">
+  </div>
+
+  <div class="sabor invertido">
+    <img src="imagen naranja.jpeg" alt="Helado de Mango con tequila">
+    <div class="sabor-texto">
+      <h3>Mango con tequila</h3>
+      <p>El sabor del Caribe hecho helado. La pulpa natural del mango maduro se mezcla con un toque de tequila blanco, creando una explosión tropical que combina dulzura y un suave picor. Su textura es cremosa pero con una frescura que recuerda a un cóctel bajo el sol. Cada cucharada deja una sensación vibrante y jugosa que despierta los sentidos.</p>
+    </div>
+  </div>
+
+  <div class="sabor">
+    <div class="sabor-texto">
+      <h3>Maracuyá con ron blanco</h3>
+      <p>Refrescante, ácido y deliciosamente aromático. El maracuyá aporta su característico sabor exótico y perfumado, mientras que el ron blanco añade un matiz cálido y profundo. Este helado tiene una textura ligera y espumosa, ideal para disfrutar en una tarde calurosa. Cada bocado deja un equilibrio perfecto entre acidez tropical y dulzura caribeña, con un final suave que invita a más.</p>
+    </div>
+    <img src="Dippin dots!_).jpeg" alt="Helado de Maracuya con Ron Blanco">
+  </div>
+
+  <div class="sabor invertido">
+    <img src="Mini melts icecream cotton candy flavor.jpeg" alt="Helado de Frutos Rojos Con vodka">
+    <div class="sabor-texto">
+      <h3>Frutos rojos con vodka</h3>
+      <p>Una experiencia intensa y vibrante. Las frambuesas, moras y arándanos frescos se fusionan con un delicado toque de vodka, logrando un sabor equilibrado entre dulzura natural y frescura alcohólica. Su textura aterciopelada y ligeramente helada resalta la acidez de los frutos, mientras el vodka potencia los aromas frutales. Es un helado audaz, moderno y con un espíritu libre.</p>
+    </div>
+  </div>
+
+  <div class="sabor">
+    <div class="sabor-texto">
+      <h3>Chocolate con whisky</h3>
+      <p>El encuentro entre la intensidad del cacao oscuro y la elegancia del whisky escocés. Este helado tiene una textura densa y cremosa que se derrite lentamente, liberando notas de caramelo, madera tostada y vainilla. El whisky añade un toque cálido que equilibra la amargura del chocolate, dejando un retrogusto profundo y envolvente. Ideal para quienes buscan una experiencia adulta, intensa y con carácter.</p>
+    </div>
+    <img src="descarga.jpeg" alt="Helado de Chocolate Con Whisky">
+  </div>
+</section>
+
+<!-- Seccion de pedidos -->
+<section class="pedidos-section" id="pedidos">
+  <h2 class="titulo-pedidos">Haz tu Pedido</h2>
+  <div class="pedido">
+    <img src="Dippin Dots🌸_.jpeg" alt="Pedido especial">
+    <div class="pedido-texto">
+      <h3>Helados personalizados</h3>
+      <p>Elige tus sabores favoritos y crea combinaciones únicas. Puedes personalizar tu pedido con toppings y presentación especial. Recuerda que tenemos multiples sabores a un solo precio.<br> Aprovecha nuestro 2x1 antes que se acaben !No dejes que se derrita la oportunidad¡ ​​​🍦​​​😍​ </p>
+    </div>
+  </div>
+
+  <div class="pedido invertido">
+    <div class="pedido-texto">
+      <h3>Pedidos para eventos</h3>
+      <p>Ofrecemos opciones para fiestas, bodas y celebraciones con diseños temáticos y helados artesanales. "El postre perfecto para compartir... o no." 😋​</p>
+    </div>
+    <img src="dippin, ice cream.jpeg" alt="Pedido de evento">
+  </div>
+</section>
+
+<!-- coleccionables -->
+<section class="coleccionables-fondo" id="coleccionables">
+  <h2 class="titulo-coleccionables">Coleccionables Rainbow</h2>
+  <div class="coleccionable">
+    <img src="imagen de cucharitas.png" alt="Vaso coleccionable">
+    <div class="coleccionable-texto">
+      <h3>Cucharitas Edición Limitada</h3>
+      <p>Descubre nuestras cucharitas inspiradas en el logo de Rainbow Cream, con diseño de acoiris, encuentralas en nuestras 3 presentaciones, cucharita, trevol de la suerte y flor magica. ¿Que esperas?, ven por la tuya. ​😃​  <br>¡Cámbialos cada temporada!</p>
+    </div>
+  </div>
+</section>
+
+    <footer class="footer-cream">
+  <div class="footer-inner">
+    <div class="footer-col">
+      <h4>Contáctanos</h4>
+      <p>Teléfono: 313 4767761</p>
+    </div>
+    <div class="footer-col">
+      <h4>Síguenos</h4>
+        <p><a href="https://www.instagram.com/rainbow_creamhelado" target="_blank" class="social-link">
+        <i class="fa-brands fa-instagram"></i> Instagram</a>
+    |   <a href="https://www.facebook.com/profile.php?id=61565129432094" target="_blank" class="social-link facebook">
+        <i class="fa-brands fa-facebook-f"></i> Facebook
+        </a>
+    </div>
+    <div class="footer-col">
+      <h4>Enlaces útiles</h4>
+      <ul>
+        <li><a href="#">Términos y condiciones</a></li>
+        <li><a href="#">Política de privacidad</a></li>
+        <li><a href="#">Trabaja con nosotros</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Helados Rainbowcream - Sabor y diversion®.</p>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,418 @@
+body {
+    background: linear-gradient(345deg, #ff8fb0, #a79df3, #8dbaff, #8cffcd);
+    background-size: cover;
+    background-attachment: fixed;
+    min-height: 100vh;
+    margin: 0;
+    font-family: "Nunito", sans-serif;
+}
+
+/*Esta es la barra de arriba :P*/
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #ff8fb0;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    padding: 12px 40px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+/* Esta es la parte del nombre de la izquierda de la barra :D*/
+
+.logo {
+  font-size: 35px;
+  font-weight: 700;
+  font-family: "Baloo 2", sans-serif;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.logo .rainbow {
+  color: #65e8ff;
+  text-shadow:
+    -2px -2px 0 #002b5b,
+    2px -2px 0 #002b5b,
+    -2px 2px 0 #002b5b,
+    2px 2px 0 #002b5b;
+}
+
+
+.logo .cream {
+  color: #ff6593;
+  text-shadow:
+    -2px -2px 0 #002b5b,
+    2px -2px 0 #002b5b,
+    -2px 2px 0 #002b5b,
+    2px 2px 0 #002b5b;
+}
+
+
+.menu {
+    display: flex;
+    gap: 20px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: 600;
+    font-family: "Baloo 2", sans-serif;
+    transition: all 0.3s ease;
+    border-radius: 30px;
+    padding: 8px 16px;
+}
+
+.menu a:hover {
+    background: linear-gradient(135deg, #ac5e75, #9085e2);
+    color: white;
+    transform: translateY(-3px);
+}
+
+
+.menu-toggle {
+    display: none;
+    font-size: 26px;
+    color: #6a5acd;
+    cursor: pointer;
+}
+
+/*Esta parte es por si la pantalla cambia, como lo puede ser un celular*/
+@media (max-width: 768px) {
+    .menu {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 60px;
+        right: 0;
+        background: white;
+        width: 200px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+        border-radius: 8px;
+    }
+
+    .menu.active {
+        display: flex;
+    }
+
+    .menu a {
+        padding: 12px;
+        text-align: center;
+        border-bottom: 1px solid #eee;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+}
+
+
+.titulo {
+    text-align: center;
+    padding: 40px;
+    padding-top: 1px;
+}
+
+header h1 img {
+    border-radius: 10px;
+    font-family: "Baloo 2", "Nunito", sans-serif;
+    color: rgb(72, 123, 219);
+}
+
+h2 {
+    text-align: center;
+    color: rgb(255, 255, 255);
+    font-family: "Baloo 2", "Nunito", sans-serif;
+    font-size: 20px;
+    margin-top: -1px;
+    display: inline-block;
+    padding: 10px 40px;
+    border-radius: 50px; /* esto crea el efecto ovalado */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); 
+}
+
+.fondo_completo{
+  background: linear-gradient(180deg, #ffd6e8, #c6d6ff);
+  margin: 50px;
+  border-radius: 50px;
+  padding-top: 20px;
+  padding-bottom: 10px;
+}
+.informacion {
+    color: rgb(67, 115, 204);
+    text-align: center;
+    font-family: "Baloo 2", "Nunito", sans-serif;
+    font-size: 1.2rem;
+}
+
+.galeria {
+    position: relative;
+    width: 80%;
+    max-width: 800px;
+    margin: 50px auto;
+    overflow: hidden;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+}
+
+.imagenes {
+    display: flex;
+    width: 50%;
+    transition: transform 0.6s ease;
+}
+
+.imagenes img {
+    width: 100%;
+    flex: 0 0 100%;
+    height: 400px;
+    object-fit: cover;
+}
+
+.boton-galeria {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(255, 222, 247, 0);
+    border: none;
+    font-size: 28px;
+    cursor: pointer;
+    padding: 10px 15px;
+    border-radius: 30%;
+    color: #83fff900;
+    transition: background 0.3s;
+}
+
+.boton-galeria:hover {
+    background: rgba(253, 203, 255, 0.418);
+}
+
+.prev {
+    left: 10px;
+}
+
+.next {
+    right: 10px;
+}
+
+.footer-cream {
+  background: #111; 
+  color: #eee;
+  font-family: "Nunito", sans-serif;
+  padding: 40px 20px;
+}
+
+.footer-cream .footer-inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-cream .footer-col {
+  flex: 1 1 220px;
+}
+
+.footer-cream h4 {
+  margin-bottom: 12px;
+  font-size: 18px;
+  color: #ff8fb0; 
+}
+
+.footer-cream a {
+  color: #eee;
+  text-decoration: none;
+}
+
+.footer-cream a:hover {
+  text-decoration: underline;
+}
+
+.footer-cream ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-cream ul li {
+  margin-bottom: 8px;
+}
+
+.footer-cream .footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 14px;
+  color: #999;
+}
+
+.sabores-section {
+  margin-top: -110px; 
+  padding: 140px 10%;
+}
+
+.titulo-sabores {
+  text-align: center;
+  color: rgb(72, 123, 219);
+  font-size: 2.2rem;
+  margin-bottom: 50px;
+  font-family: "Baloo 2", "Nunito", sans-serif;
+}
+
+.sabor {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 80px;
+  gap: 40px;
+}
+
+.sabor img {
+  width: 45%;
+  height: auto;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.titulo-sabores{
+  color: rgb(253, 255, 255);
+}
+
+.sabor-texto {
+  width: 50%;
+  font-family: "Baloo 2", "Nunito", sans-serif;
+}
+
+.sabor-texto h3 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  font-family: "Baloo 2", "Nunito", sans-serif;
+  color: rgb(255, 255, 255);
+  display: inline-block;
+  padding: 1px 40px;
+  border-radius: 50px; 
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); 
+}
+
+.sabor-texto p {
+  font-size: 1.3rem;
+  line-height: 1.5;
+  font-family: "Baloo 2", "Nunito", sans-serif;
+  color: rgb(255, 255, 255);
+  display: inline-block;
+  padding: 15px 50px;
+  border-radius: 30px; 
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+@media (max-width: 768px) {
+  .sabor, .sabor.invertido {
+    flex-direction: column;
+  }
+
+  .sabor img, .sabor-texto {
+    width: 100%;
+  }
+
+  .sabor-texto {
+    text-align: center;
+  }
+}
+
+/* SECCIÓN PEDIDOs */
+.pedidos-section {
+  padding: 100px 10%;
+  background: linear-gradient(180deg, #ffffff, #ffd6e8);
+}
+
+.titulo-pedidos {
+  text-align: center;
+  color: rgb(72, 123, 219);
+  font-size: 2.2rem;
+  margin-bottom: 50px;
+  font-family: "Baloo 2", "Nunito", sans-serif;
+}
+
+.pedido {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 80px;
+  gap: 40px;
+}
+
+.pedido img {
+  width: 45%;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.pedido-texto {
+  font-size: 30px;
+  width: 50%;
+  color: rgb(72, 123, 219);
+  font-family: "Baloo 2", "Nunito", sans-serif;
+}
+
+.pedido.invertido {
+  flex-direction: row-reverse;
+}
+
+/* SECCIÓN COLECCIONABLES*/
+
+.coleccionables-fondo {
+  padding: 70px 10%;
+  background: linear-gradient(180deg, #ffd6e8, #c6d6ff);
+}
+
+.titulo-coleccionables {
+  text-align: center;
+  color: rgb(72, 123, 219);
+  font-size: 2.2rem;
+  margin-bottom: 50px;
+  font-family: "Baloo 2", "Nunito", sans-serif;
+}
+
+.coleccionable {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 80px;
+  gap: 40px;
+}
+
+.coleccionable img {
+  width: 45%;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.coleccionable-texto {
+  font-size: 30px;
+  width: 50%;
+  color: rgb(72, 123, 219);
+  font-family: "Baloo 2", "Nunito", sans-serif;
+}
+
+.coleccionable.invertido {
+  flex-direction: row-reverse;
+}
+
+
+@media (max-width: 768px) {
+  .pedido, .pedido.invertido,
+  .coleccionable, .coleccionable.invertido {
+    flex-direction: column;
+  }
+
+  .pedido img, .coleccionable img,
+  .pedido-texto, .coleccionable-texto {
+    width: 100%;
+  }
+
+  .pedido-texto, .coleccionable-texto {
+    text-align: center;
+  }
+}
